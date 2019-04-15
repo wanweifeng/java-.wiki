@@ -43,11 +43,17 @@
 
 ## StringBuffer的方法
 1. 添加方法
-
+append方法：`StringBuffer append(String str)`将任意类型（不仅仅是String）数据加入StringBuffer类对象中，并返回对象的this。（可以进行链式编程）
 2. 删除方法
-
+delete方法：`StringBuffer delete(int start,int end)`删除指定索引的字符，返回对象的this。
+deleteCharAt方法：类似
 3. 替换方法
-
+replace方法：类似于delete方法
 4. 反转方法
-
+reverse方法：类似与delete方法
 5. 截取方法
+subString方法：`String subString(int start,int end)`截取StringBuffer对象的一部分内容，返回类型为String。注意不改变对象本身的内容。
+
+## StringBuffer和StringBuilder
+区别在于StringBuilder是线程不安全的，常用于单线程。
+##
