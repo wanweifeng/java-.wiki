@@ -34,3 +34,20 @@
 ### 转换类方法
 
 ## 练习代码：获得大字符串中某个小字符串的数量
+
+# StringBuffer类
+
+## StringBuffer类的概述
+1. StringBuffer是线程安全的可变类（字符序列）。由于String类是不可变类，往往制造大量内存垃圾，使用StringBuffer类可能可以节省内存空间。
+2. 构造方法：StringBuffer(String str)用字符串对象初始化StringBuffer对象。其他构造方法：StringBuffer(int capacity)
+
+## StringBuffer的方法
+1. 添加方法
+
+2. 删除方法
+
+3. 替换方法
+
+4. 反转方法
+
+5. 截取方法
